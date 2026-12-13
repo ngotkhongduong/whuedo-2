@@ -1,0 +1,897 @@
+
+/* =========================================================
+   RESPONSIVE.CSS
+   TABLET AND MOBILE
+   ========================================================= */
+
+/* =========================================================
+   01. TABLET + MOBILE
+   MAX WIDTH: 760PX
+   ========================================================= */
+
+@media screen and (max-width: 760px) {
+
+    :root {
+        --header-height: 66px;
+        --section-padding: 35px 10px;
+    }
+
+    /* -----------------------------------------------------
+       HEADER
+       ----------------------------------------------------- */
+
+    .site-header {
+        height: 66px;
+        padding: 0 25px;
+    }
+
+    .menu-toggle {
+        display: block;
+        z-index: 2;
+    }
+
+    .main-nav {
+        position: absolute;
+        top: 65px;
+        left: 0;
+        right: 0;
+
+        display: none;
+        flex-direction: column;
+        gap: 17px;
+
+        padding: 18px 25px 25px;
+
+        background: rgba(247, 250, 255, .99);
+        border-bottom: 1px solid #cbd9ef;
+        box-shadow: 0 15px 25px rgba(33, 79, 154, .10);
+
+        transform: none;
+    }
+
+    .main-nav.active {
+        display: flex;
+    }
+
+    /* -----------------------------------------------------
+       HERO
+       ----------------------------------------------------- */
+
+    .hero {
+        min-height: calc(100svh - 66px);
+        padding: 35px 15px 50px;
+    }
+
+    .hero-ornament {
+        font-size: 65px;
+    }
+
+    .hero-script {
+        font-size: clamp(27px, 8vw, 36px);
+    }
+
+    .hero-photo-wrap {
+        width: 100%;
+        min-height: 100svh;
+    }
+
+    .hero-photo-wrap .couple-names {
+        top: 8%;
+    }
+
+    .hero .couple-names {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        width: 100%;
+        margin: 300px 0 8px !important;
+        padding: 0 10px;
+
+        font-size: clamp(20px, 8vw, 30px);
+        line-height: 1.2;
+        text-align: center;
+    }
+
+    .groom-name,
+    .bride-name {
+        font-size: clamp(20px, 6vw, 30px);
+    }
+
+    .hero .groom-name,
+    .hero .bride-name {
+        display: block;
+        max-width: 100%;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    .hero .couple-and {
+        font-size: .75em;
+    }
+
+    .hero .save-the-date {
+        margin-right: 0 !important;
+        font-size: clamp(18px, 5vw, 24px) !important;
+        text-align: center;
+    }
+
+    .hero .hero-date {
+        margin-left: 0 !important;
+        font-size: clamp(13px, 3.8vw, 17px) !important;
+        text-align: center;
+    }
+
+    /* Locked cover */
+
+    body.invitation-locked .hero {
+        padding: 0;
+    }
+
+    body.invitation-locked .hero-photo {
+        width: min(250px, 72vw);
+        height: min(36svh, 250px);
+    }
+
+    body.invitation-locked .hero-script {
+        font-size: clamp(27px, 8vw, 36px);
+    }
+
+    body.invitation-locked .hero .couple-names {
+        margin-top: 300px !important;
+    }
+
+    body.invitation-locked .hero .save-the-date {
+        margin-right: 0 !important;
+    }
+
+    body.invitation-locked .hero .hero-date {
+        margin-left: 0 !important;
+    }
+
+    /* Opened cover */
+
+    body.invitation-opened .hero {
+        min-height: calc(100svh - 66px);
+        padding: 35px 15px 50px;
+    }
+
+    /* -----------------------------------------------------
+       INTRODUCTION
+       ----------------------------------------------------- */
+
+    .intro-cp {
+        max-width: 100%;
+    }
+
+    .couple-signature {
+        width: 100vw;
+        max-width: 100vw;
+    }
+
+    /* -----------------------------------------------------
+       COUNTDOWN
+       ----------------------------------------------------- */
+
+    .countdown {
+        gap: 10px;
+    }
+
+    .countdown div {
+        min-width: 53px;
+    }
+
+    .countdown strong {
+        font-size: 39px;
+    }
+
+    .countdown span {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .countdown > i {
+        font-size: 20px;
+    }
+
+    /* -----------------------------------------------------
+       STORY
+       ----------------------------------------------------- */
+
+    .story-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        max-width: 520px;
+    }
+
+    .story-image {
+        width: 100%;
+        max-width: 380px;
+        height: 390px;
+        margin: auto;
+    }
+
+    .story-text {
+        text-align: center;
+    }
+
+    .story-text h3 {
+        font-size: 42px;
+    }
+
+    /* -----------------------------------------------------
+       EVENTS
+       ----------------------------------------------------- */
+
+    .event-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+    }
+
+    .event-card {
+        padding: 30px 22px;
+    }
+
+    .event-date-grid {
+        gap: 4px;
+    }
+
+    .date-time-col,
+    .date-year-col {
+        min-width: 50px;
+    }
+
+    .date-day-col {
+        padding: 0 10px;
+    }
+
+    /* -----------------------------------------------------
+       WEDDING CALENDAR
+       ----------------------------------------------------- */
+
+    .wedding-calendar {
+        max-width: 100%;
+        padding: 28px 12px;
+    }
+
+    .calendar-title {
+        font-size: 31px;
+    }
+
+    .calendar-days {
+        row-gap: 10px;
+    }
+
+    .calendar-days > span,
+    .calendar-days .wedding-day-selected {
+        width: 29px;
+        height: 29px;
+        font-size: 13px;
+    }
+
+    /* -----------------------------------------------------
+       GALLERY
+       ----------------------------------------------------- */
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 180px;
+        gap: 9px;
+    }
+
+    .gallery-item.wide {
+        grid-column: span 2;
+    }
+
+    /* -----------------------------------------------------
+       RSVP
+       ----------------------------------------------------- */
+
+    .rsvp-inner form,
+    #rsvpForm {
+        padding: 25px 20px;
+    }
+
+    /* -----------------------------------------------------
+       THANK YOU
+       ----------------------------------------------------- */
+
+    .thankyou {
+        padding-top: 70px;
+        padding-bottom: 65px;
+    }
+
+    /* -----------------------------------------------------
+       MUSIC BUTTON
+       ----------------------------------------------------- */
+
+    .music-toggle {
+        right: 18px;
+        bottom: 18px;
+        width: 44px;
+        height: 44px;
+    }
+
+    /* -----------------------------------------------------
+       PAGE FRAME
+       ----------------------------------------------------- */
+
+    .page-frame {
+        inset: 6px;
+    }
+
+    /* -----------------------------------------------------
+       BACKGROUND
+       ----------------------------------------------------- */
+
+    body {
+        background-position: center top;
+        background-attachment: scroll;
+        background-size: auto 100vh;
+        background-repeat: repeat-y;
+    }
+
+    .hero {
+        background-position: center center;
+    }
+
+    .intro,
+    .story-section,
+    .gallery-section,
+    .thankyou,
+    .countdown-section,
+    .events-section,
+    .rsvp-section {
+        backdrop-filter: none;
+    }
+}
+
+/* =========================================================
+   02. SMALL PHONES
+   MAX WIDTH: 420PX
+   ========================================================= */
+
+@media screen and (max-width: 420px) {
+
+    /* Event card */
+
+    .event-card {
+        padding: 24px 14px;
+    }
+
+    .event-date-grid {
+        gap: 4px;
+    }
+
+    .date-time-col,
+    .date-year-col {
+        min-width: 50px;
+    }
+
+    .event-time {
+        font-size: 21px;
+    }
+
+    .event-year {
+        font-size: 17px;
+    }
+
+    .date-day-col {
+        padding: 0 10px;
+    }
+
+    .event-day {
+        font-size: 44px;
+    }
+
+    .event-month {
+        font-size: 13px;
+    }
+}
+
+/* =========================================================
+   03. SMALLER PHONES
+   MAX WIDTH: 390PX
+   ========================================================= */
+
+@media screen and (max-width: 390px) {
+
+    .hero-script {
+        font-size: 30px;
+    }
+
+    .hero h1.couple-names {
+        letter-spacing: -.8px;
+    }
+
+    .couple-signature {
+        letter-spacing: -.5px;
+    }
+
+    .countdown {
+        gap: 6px;
+    }
+
+    .countdown div {
+        min-width: 48px;
+    }
+
+    .countdown strong {
+        font-size: 34px;
+    }
+
+    .gallery-grid {
+        grid-auto-rows: 145px;
+    }
+
+    .story-image {
+        height: 320px;
+    }
+}
+
+/* =========================================================
+   04. VERY SMALL PHONES
+   MAX WIDTH: 350PX
+   ========================================================= */
+
+@media screen and (max-width: 350px) {
+
+    .hero h1.couple-names {
+        letter-spacing: -1px;
+    }
+
+    .hero h1.couple-names i {
+        padding: 0 2px;
+    }
+
+    .couple-signature {
+        letter-spacing: -.6px;
+    }
+
+    .couple-signature span {
+        padding: 0 2px;
+    }
+
+    body.invitation-locked .hero-photo {
+        width: min(215px, 65vw);
+    }
+
+    .countdown {
+        gap: 4px;
+    }
+
+    .countdown div {
+        min-width: 43px;
+    }
+
+    .countdown strong {
+        font-size: 30px;
+    }
+}
+
+/* =========================================================
+   05. SHORT MOBILE SCREENS
+   MAX WIDTH: 760PX
+   MAX HEIGHT: 680PX
+   ========================================================= */
+
+@media screen and (max-width: 760px) and (max-height: 680px) {
+
+    body.invitation-locked .hero {
+        padding-top: 5px;
+        padding-bottom: 7px;
+    }
+
+    body.invitation-locked .hero-ornament {
+        margin-bottom: 1px;
+        font-size: 22px;
+    }
+
+    body.invitation-locked .hero .eyebrow {
+        margin-bottom: 1px;
+        font-size: 9px;
+    }
+	.eyebrow-22{
+		font-size: 9px;
+	}
+
+    body.invitation-locked .hero-script {
+        font-size: 27px;
+    }
+
+    body.invitation-locked .hero h1.couple-names {
+        margin: 2px 0;
+    }
+
+    body.invitation-locked .hero-subtitle {
+        margin: 2px 0 5px;
+        font-size: 8px;
+    }
+
+    body.invitation-locked .hero-photo {
+        width: min(230px, 65vw);
+        height: min(32svh, 215px);
+    }
+
+    body.invitation-locked .hero-date {
+        margin: 5px 0 3px;
+        font-size: 9px;
+    }
+
+    body.invitation-locked .open-invitation {
+        padding: 7px 18px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE HERO SYNC WITH DESKTOP / LAPTOP
+   ========================================================= */
+
+@media screen and (max-width: 760px) {
+
+    /* 1. Giữ khu vực hero full màn hình và không bị padding đẩy lệch */
+    .hero,
+    body.invitation-locked .hero,
+    body.invitation-opened .hero {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        min-height: 100svh !important;
+        height: 100svh !important;
+        max-height: 100svh !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        overflow: hidden !important;
+        background: transparent !important;
+    }
+
+    /* 2. Giữ khung ảnh 00.jpg trọn chiều cao màn hình như trên laptop */
+    .hero-photo-wrap,
+    body.invitation-locked .hero-photo-wrap,
+    body.invitation-opened .hero-photo-wrap {
+        position: relative !important;
+        height: 100svh !important;
+        max-height: 100svh !important;
+        width: auto !important;
+        max-width: 100% !important;
+        aspect-ratio: 3 / 4;
+        min-height: 0 !important;
+        margin: 0 auto !important;
+        padding: 0 !important;
+        overflow: hidden !important;
+    }
+
+    .hero-photo.photo-frame.invitation-trigger,
+    body.invitation-locked .hero-photo.photo-frame.invitation-trigger {
+        position: relative !important;
+        inset: auto !important;
+        display: block !important;
+        width: 100% !important;
+        height: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+        background: transparent !important;
+    }
+
+    .hero-photo.photo-frame.invitation-trigger img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+        object-position: center !important;
+    }
+
+    /* 3. Lớp phủ giữ đúng tỷ lệ như trên laptop */
+    .hero-overlay-content {
+        position: absolute !important;
+        inset: 0 !important;
+        z-index: 10 !important;
+        pointer-events: none !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: space-between !important;
+        padding: 8% 5% 5% !important;
+    }
+
+    /* 4. Trái tim lớn vừa vặn trên màn hình hẹp của điện thoại */
+    .hero-center-stack {
+        margin: auto auto 6% auto !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        width: 100% !important;
+    }
+
+    .hero-center-stack .hero-heart-box,
+    .hero-heart-box {
+        position: relative !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: min(320px, 78vw) !important;
+        aspect-ratio: 240 / 210 !important;
+        margin: 0 auto 10px auto !important;
+        transform: translateX(3%) rotate(6deg) !important;
+        transform-origin: center center !important;
+        overflow: visible !important;
+    }
+
+    /* 5. Tên cặp đôi bên trong trái tim không bị vỡ cỡ chữ trên mobile */
+    .hero-heart-box .couple-names,
+    body.invitation-locked .hero .hero-heart-box .couple-names {
+        position: relative !important;
+        top: 22% !important;
+        left: auto !important;
+        z-index: 5 !important;
+        width: 84% !important;
+        max-width: 84% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 2px !important;
+        transform: rotate(-6deg) translateY(-15%) !important;
+        text-align: center !important;
+    }
+
+    .hero-heart-box .groom-name,
+    .hero-heart-box .bride-name,
+    .hero .hero-heart-box .groom-name,
+    .hero .hero-heart-box .bride-name {
+        display: block !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        font-family: var(--script), "Great Vibes", cursive !important;
+        font-size: clamp(49px, 7.6vw, 60px) !important;
+        line-height: 1.15 !important;
+    }
+
+    .hero-heart-box .bride-name,
+    .hero .hero-heart-box .bride-name {
+        padding-left: 18px !important;
+    }
+
+    /* 6. Save the date & Ngày cưới giữ kích thước rõ nét trên mobile */
+    .hero-center-stack .save-the-date,
+    body.invitation-locked .hero .hero-center-stack .save-the-date {
+        margin: 0 0 2px 0 !important;
+        font-size: clamp(22px, 6.2vw, 30px) !important;
+        line-height: 1.15 !important;
+        text-align: center !important;
+    }
+
+    .hero-center-stack .hero-date,
+    body.invitation-locked .hero .hero-center-stack .hero-date {
+        margin: 0 !important;
+        font-size: clamp(21px, 6vw, 30px) !important;
+        line-height: 1.15 !important;
+        text-align: center !important;
+    }
+
+    /* 7. Nút Chạm để mở thiệp gọn đẹp ở góc dưới bên phải */
+    .hero-overlay-content > .open-invitation,
+    body.invitation-locked .hero-overlay-content > .open-invitation {
+        align-self: flex-end !important;
+        margin: 0 !important;
+        padding: 7px 13px !important;
+        gap: 6px !important;
+        pointer-events: auto !important;
+    }
+
+    .hero-overlay-content > .open-invitation .tapp {
+        font-size: 11px !important;
+    }
+}
+
+@media screen and (max-width: 760px) {
+    .gallery-grid .gallery-item.tall-21 {
+        grid-column: 1 / -1 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .gallery-grid .gallery-item.tall-21 img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center 20% !important;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .wedding-card-box {
+        padding: 30px 12px;
+    }
+
+    .wedding-gift {
+        width: min(100%, 310px);
+        height: 270px;
+    }
+
+    .gift-box-body {
+        height: 160px;
+    }
+
+    .gift-box-lid {
+        bottom: 150px;
+    }
+
+    .gift-letter {
+        bottom: 100px;
+    }
+
+    .wedding-qr-list {
+        gap: 10px;
+    }
+
+    .qr-card {
+        padding: 13px 7px;
+    }
+
+    .qr-card-title h4 {
+        font-size: 16px;
+    }
+
+    .qr-card img {
+        width: 100%;
+    }
+
+    .qr-heading h3 {
+        font-size: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wedding-card-box *,
+    .wedding-card-box *::before,
+    .wedding-card-box *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .gift-scroll-btn {
+        left: 12px;
+        bottom: 82px;
+        width: 44px;
+        height: 44px;
+    }
+}
+
+/* =========================================================
+   MOBILE OVERRIDE: 3-LINE COUPLE NAMES (STAGGERED & RAISED)
+   ========================================================= */
+
+@media screen and (max-width: 760px) {
+
+    .hero-overlay-content {
+        padding: 4% 4% 3% !important;
+        justify-content: flex-end !important;
+    }
+
+    /* Nâng cụm tên + ngày cưới lên trên tương ứng trên mobile */
+    .hero-center-stack {
+        width: 100% !important;
+        margin: auto 0 25% 0 !important;
+    }
+
+    .hero-center-stack .hero-heart-box,
+    .hero-heart-box {
+        width: 100% !important;
+        max-width: 100% !important;
+        aspect-ratio: auto !important;
+        margin: 0 0 6px 0 !important;
+        transform: none !important;
+    }
+
+    .hero-heart-box .couple-names,
+    body.invitation-locked .hero .hero-heart-box .couple-names {
+        position: static !important;
+        top: auto !important;
+        left: auto !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        transform: none !important;
+        align-items: stretch !important;
+        gap: 0 !important;
+    }
+
+    /* Thành Đô: cỡ chữ lớn, thụt vào 6% không chạm mép trái */
+    .hero-heart-box .groom-name,
+    .hero .hero-heart-box .groom-name {
+        align-self: flex-start !important;
+        text-align: left !important;
+        padding-left: 3% !important;
+        font-size: clamp(48px, 9.8vw, 52px) !important;
+        line-height: 0.95 !important;
+    }
+
+    /* Ký tự & kéo sát 2 dòng tên */
+    .couple-and-line {
+        align-self: center !important;
+        margin: -7px 0 -5px -2% !important;
+        font-size: clamp(28px, 7.5vw, 38px) !important;
+        line-height: 1.25 !important;
+    }
+
+    /* Bích Huệ: cỡ chữ lớn, thụt vào 5% không chạm mép phải */
+    .hero-heart-box .bride-name,
+    .hero .hero-heart-box .bride-name {
+        align-self: flex-end !important;
+        text-align: right !important;
+        padding-left: 0 !important;
+        padding-right: 4% !important;
+        font-size: clamp(48px, 9.8vw, 52px) !important;
+        line-height: 1.25 !important;
+    }
+
+    .hero-center-stack .save-the-date,
+    body.invitation-locked .hero .hero-center-stack .save-the-date {
+        font-size: clamp(20px, 5.4vw, 27px) !important;
+    }
+
+    .hero-center-stack .hero-date,
+    body.invitation-locked .hero .hero-center-stack .hero-date {
+        font-size: clamp(19px, 5.2vw, 26px) !important;
+    }
+
+    /* Nút Chạm để mở thiệp ở cuối ảnh (góc dưới bên phải) */
+    .hero-overlay-content > .open-invitation,
+    body.invitation-locked .hero-overlay-content > .open-invitation {
+        position: absolute !important;
+        top: auto !important;
+        bottom: 2.5% !important;
+        right: 3% !important;
+        left: auto !important;
+        margin: 0 !important;
+        z-index: 15 !important;
+    }
+}
+
+@media (max-width: 768px) {
+  .event-grid {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .event-grid .event-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+
+  .event-grid .families-box {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 14px 10px !important;
+  }
+
+  .event-grid .family-title {
+    font-size: 0.9rem !important;
+  }
+
+  .event-grid .family-parent,
+  .event-grid .family-child {
+    font-size: 0.85rem !important;
+    line-height: 1.35 !important;
+  }
+  .bride-address, .bride-guest {
+	font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .event-grid .event-weekday,
+  #ceremonyWeekday {
+    transform: translateX(-15px) !important;
+  }
+}

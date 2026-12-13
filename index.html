@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#edf6ff">
+  <meta name="description" content="Trân trọng kính mời bạn đến chung vui trong ngày trọng đại của Đô & Huệ.">
+  <title>Đô & Huệ — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+<body class="invitation-locked">
+  <div class="page-frame" aria-hidden="true"></div>
+  <div class="decor-layer" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home">Đ <span class="brand-and">&</span> H</a>
+    <button class="menu-toggle" aria-label="Mở menu" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+	  <a href="#events">Ngày cưới</a>
+	  <a href="#gallery">Album</a>
+      <a href="#card-box">Hộp quà</a>      
+      <a class="nav-rsvp" href="#rsvp">RSVP</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">      
+
+		<div class="hero-photo-wrap">
+		  <button class="hero-photo photo-frame invitation-trigger"
+				  type="button"
+				  data-open-invitation
+				  aria-label="Chạm để mở thiệp">
+			<img src="images/00.jpg"
+				 alt="Chạm để mở thiệp"
+				 onerror="this.parentElement.classList.add('image-empty')">
+		  </button>
+
+		  <div class="hero-overlay-content">
+			<div class="hero-center-stack">
+			  <div class="hero-heart-box">			
+				<h1 class="couple-names">
+				  <span class="groom-name">Thành Đô</span>
+				  <span class="couple-and-line" aria-label="và">&amp;</span>
+				  <span class="bride-name">Bích Huệ</span>
+				</h1>
+			  </div>
+
+			  <div class="hero-date-block">
+				<p class="save-the-date">Save the date 𝄞</p>
+				<p class="hero-date" data-wedding-date>27/12/2026</p>
+			  </div>
+			</div>
+
+			<button class="open-invitation" id="openInvitation" type="button">
+			  <span class="seal">𑣲⋆</span>
+			  <span class="tapp">Chạm để mở thiệp</span>
+			</button>
+		  </div>
+		</div>   
+           
+    </section>
+	
+	<section class="events-section reveal" id="events">
+      <div class="section-heading">
+		<p class="eyebrow">TRÂN QUÝ MỜI</p>
+		<p class="bride-guest"><strong></strong></p>
+        <p class="eyebrow">ĐẾN THAM DỰ LỄ CƯỚI CỦA</p>
+		<p class="groom-name-upcase">Thành Đô</p>
+		<i> 𐚁 </i>
+		<p class="bride-name-upcase">Bích Huệ</p>        
+        <p>Rất mong được đón tiếp bạn trong ngày vui của gia đình chúng mình.</p>
+      </div>
+      <div class="event-grid">
+	  <article class="event-card">		
+		<p class="event-weekday" id="ceremonyWeekday">THỨ BẢY</p>
+
+		<div class="event-date-grid">
+		  <div class="date-col date-time-col">
+			<span class="event-time" id="ceremonyTime">18:00</span>
+		  </div>
+
+		  <div class="date-col date-day-col">
+			<span class="event-day" id="ceremonyDay">26</span>
+			<span class="event-month" id="ceremonyMonth">THÁNG 12</span>
+		  </div>
+
+		  <div class="date-col date-year-col">
+			<span class="event-year" id="ceremonyYear">Năm 2026</span>
+		  </div>
+		</div>
+
+		<p class="event-time-lunar" id="ceremonyLunar">(Tức ngày 18 tháng 11 năm Bính Ngọ)</p>
+		
+		<p class="bride-address"><strong>Tại nhà gái:</strong> 119 Hòa Bình, Yên Thanh, Uông Bí, Quảng Ninh, Việt Nam</p>
+
+		<div class="event-action">
+		  <a class="text-link map-pill-btn" id="ceremonyMap" href="#" target="_blank" rel="noopener">
+			<span class="map-icon" aria-hidden="true">↗️</span>
+			<span>Chỉ đường</span>
+		  </a>
+		</div>
+
+		<!-- Thông tin hai gia đình ở cuối thẻ -->
+		<div class="families-box" aria-label="Thông tin gia đình hai bên">
+		  <div class="family-col">
+			<p class="family-title"><u>Nhà gái</u></p>
+			<p class="family-parent"><strong>VŨ VĂN BA</strong></p>
+			<p class="family-parent"><strong>BÙI THỊ HỒNG</strong></p>
+			<p class="family-child">Cô dâu: <strong>BÍCH HUỆ</strong></p>
+		  </div>
+
+		  <div class="family-col">
+			<p class="family-title"><u>Nhà trai</u></p>
+			<p class="family-parent"><strong>NGUYỄN VĂN TRƯỜNG</strong></p>
+			<p class="family-parent"><strong>BÙI THỊ MƠ</strong></p>
+			<p class="family-child">Chú rể: <strong>THÀNH ĐÔ</strong></p>
+		  </div>
+		</div>
+	  </article>
+	</div>
+      <a class="calendar-link" id="calendarLink" href="#">＋ Lưu ngày cưới vào lịch</a>
+	  <!-- LỊCH THÁNG 12/2026 -->
+        <div class="wedding-calendar">
+
+            <div class="calendar-title">
+                Tháng 12 / 2026
+            </div>
+
+            <div class="calendar-weekdays">
+                <span>T2</span>
+                <span>T3</span>
+                <span>T4</span>
+                <span>T5</span>
+                <span>T6</span>
+                <span>T7</span>
+                <span>CN</span>
+            </div>
+
+            <div class="calendar-days">
+
+                <!-- Tuần 1 -->
+                <span class="empty"></span>
+                <span>1</span>
+                <span>2</span>
+                <span>3</span>
+                <span>4</span>
+                <span>5</span>
+                <span>6</span>
+
+                <!-- Tuần 2 -->
+                <span>7</span>
+                <span>8</span>
+                <span>9</span>
+                <span>10</span>
+                <span>11</span>
+                <span>12</span>
+                <span>13</span>
+
+                <!-- Tuần 3 -->
+                <span>14</span>
+                <span>15</span>
+                <span>16</span>
+                <span>17</span>
+                <span>18</span>
+                <span>19</span>
+                <span>20</span>
+
+                <!-- Tuần 4 -->
+                <span>21</span>
+                <span>22</span>
+                <span>23</span>
+                <span>24</span>
+                <span>25</span>                
+                <span class="wedding-day-selected">
+                    <span>26</span>
+                </span>
+				<span>27</span>
+
+                <!-- Tuần 5 -->
+                <span>28</span>
+                <span>29</span>
+                <span>30</span>
+                <span>31</span>
+                <span class="empty"></span>
+                <span class="empty"></span>
+                <span class="empty"></span>
+
+            </div>
+
+        </div>
+    </section>
+	
+	<section class="countdown-section reveal">
+      <p class="eyebrow">COUNTING DOWN TO FOREVER</p>
+      <h2>Our special day</h2>
+      <div class="countdown" aria-live="polite">
+        <div><strong class = "countingdown-s" id="days">00</strong><span>NGÀY</span></div>
+        <i>:</i><div><strong class = "countingdown-s" id="hours">00</strong><span>GIỜ</span></div>
+        <i>:</i><div><strong class = "countingdown-s" id="minutes">00</strong><span>PHÚT</span></div>
+        <i>:</i><div><strong class = "countingdown-s" id="seconds">00</strong><span>GIÂY</span></div>
+      </div>
+    </section>
+
+    <section class="intro reveal" id="invitation">
+      <p class="eyebrow-21">TWO HEARTS · ONE LOVE</p>
+      <div class="couple-signature-21">Thành Đô <i class="couple-and-21">-`♡´-</i> Bích Huệ</div>	  
+      <p class="intro-cp">Có những cuộc gặp gỡ tưởng chừng ngẫu nhiên, nhưng lại trở thành điều tuyệt vời nhất. Tình cảm chân thành nhất, là cả hai đều tự nguyện lựa chọn đối phương, mỗi ngày.</p>
+      
+      <div class="date-card">
+        <span class="date-label">THE WEDDING CELEBRATION</span>
+        <strong id="weddingDateLong">Ngày ... tháng ... năm ...</strong>
+        <span id="weddingWeekday">...</span>
+      </div>
+    </section>
+
+    <section class="gallery-section reveal" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow">THE MOMENTS</p>
+        <h2>Album của chúng mình</h2>
+        <p>Little moments, endless memories.</p>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item tall" data-image="images/03.jpg" aria-label="Xem ảnh 03"><img src="images/03.jpg" alt="Ảnh cưới 03" onerror="this.parentElement.classList.add('image-empty')"></button>
+        <button class="gallery-item tall" data-image="images/04.jpg" aria-label="Xem ảnh 04"><img src="images/04.jpg" alt="Ảnh cưới 04" onerror="this.parentElement.classList.add('image-empty')"></button>
+        <button class="gallery-item tall tall-21" data-image="images/05.jpg" aria-label="Xem ảnh 05"><img src="images/05.jpg" alt="Ảnh cưới 05" onerror="this.parentElement.classList.add('image-empty')"></button>        
+      </div>
+    </section>
+	
+	<section class="wedding-card-box" id="card-box">
+
+		<div class="wedding-card-inner">
+
+			<!-- Tiêu đề -->
+			<div class="wedding-card-heading">
+				<span class="wedding-card-subtitle">A LITTLE GIFT OF LOVE</span>
+				<h2>Hộp mừng cưới</h2>
+				<span class="wedding-card-divider">♡</span>
+				<p class="gift-hint" id="gift-hint-text">
+					Cảm ơn tình cảm của mọi người đã dành cho chúng mình!
+				</p>
+			</div>
+
+			<!-- Hộp quà -->
+			<button class="wedding-gift"
+					id="weddingGift"
+					type="button"
+					aria-label="Chạm để mở hộp mừng cưới"
+					aria-expanded="false">
+
+				<span class="gift-sparkle sparkle-1">✦</span>
+				<span class="gift-sparkle sparkle-2">✧</span>
+				<span class="gift-sparkle sparkle-3">♡</span>
+
+				<!-- Thiệp bên trong -->
+				<span class="gift-letter">
+					<span class="letter-heart">♡</span>
+					<span class="letter-title">With Love</span>
+					<span class="letter-names">Thành Đô<br>& Bích Huệ</span>
+					<span class="letter-message">
+						Thank you for your gift
+					</span>
+				</span>
+
+				<!-- Thân hộp -->
+				<span class="gift-box-body">
+					<span class="gift-box-front">
+						<span class="gift-box-ribbon"></span>
+						<span class="gift-box-band"></span>
+						<span class="gift-box-label">
+							<span>♡</span>
+							<span>Wedding Gift</span>
+						</span>
+					</span>
+				</span>
+
+				<!-- Nắp hộp -->
+				<span class="gift-box-lid">
+					<span class="gift-lid-ribbon"></span>
+					<span class="gift-bow">
+						<span class="bow-loop bow-left"></span>
+						<span class="bow-loop bow-right"></span>
+						<span class="bow-center"></span>
+					</span>
+				</span>
+
+			</button>
+
+			<p class="gift-hint" id="giftHint">
+				♡ Chạm vào hộp quà để mở ♡
+			</p>
+
+			<!-- Nội dung QR -->
+			<div class="wedding-qr-content" id="weddingQR">
+
+				<div class="qr-heading">
+					<span>♡</span>
+					<h3>Gửi lời chúc đến chúng mình</h3>
+					<p class="gift-hint-if">
+						Nếu bạn muốn gửi món quà nhỏ đến cô dâu và chú rể, có thể quét mã QR sau nhé!
+					</p>
+				</div>
+
+				<div class="wedding-qr-list">
+
+					<!-- QR nhà gái -->
+					<div class="wedding-qr-item">
+						<div class="qr-card">
+							<div class="qr-card-title">
+								<span>♡</span>
+								<h4 >Mừng cưới nhà gái</h4>
+								<span class="for-gift">Cô dâu Bích Huệ</span>
+							</div>
+
+							<img src="images/HueQR.jpg"
+								 alt="Mã QR mừng cưới nhà gái"
+								 loading="lazy">
+
+							<p class="gift-hint">Trân trọng cảm ơn!</p>
+						</div>
+					</div>					
+				</div>
+
+				<p class="wedding-card-thankyou">
+					Rất mong bạn có thể đến chung vui cùng chúng mình!
+					<span>♡</span>
+				</p>
+
+			</div>
+
+		</div>
+
+	</section>
+
+    <section class="rsvp-section reveal" id="rsvp">
+      <div class="rsvp-inner">
+        <p class="eyebrow">KINDLY REPLY</p>
+        <h2>Will you join us?</h2>
+        <p>Sự hiện diện của bạn là niềm vui và niềm vinh hạnh đối với chúng mình.</p>
+        <form id="rsvpForm">
+          <label for="guestName">Tên của bạn</label>
+          <input id="guestName" name="guestName" type="text" placeholder="Nhập tên của bạn 𐚁" required>
+          <label for="attendance">Bạn sẽ tham dự chứ?</label>
+          <select id="attendance" name="attendance" required>
+            <option value="">Vui lòng chọn</option>
+            <option value="co">Có, mình sẽ đến ♡</option>
+            <option value="khong">Rất tiếc, mình không thể tham dự</option>
+          </select>
+          <label for="guestCount">Số người tham dự</label>
+          <select id="guestCount" name="guestCount">
+            <option value="1">1 người</option><option value="2">2 người</option><option value="3">3 người</option><option value="4">4 người</option>
+			<option value="5">5 người</option><option value="6">6 người</option><option value="7">7 người</option><option value="8">8 người</option>
+          </select>
+          <label for="message">Lời chúc gửi đến cô dâu chú rể</label>
+          <textarea id="message" name="message" rows="3" placeholder="Gửi chúng mình một lời chúc nhé..."></textarea>
+          <button class="submit-button" type="submit">Gửi xác nhận & lời chúc</button>
+          <p class="form-note" id="formMessage">* Một lần nữa, xin chân thành cảm ơn lời chúc phúc của bạn.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="thankyou reveal">
+      <h2>Thank you</h2>
+      <p class="thanks-ag">Cảm ơn bạn đã là một phần trong hành trình yêu thương của chúng mình.
+	  <br><br>
+	  WITH LOVE · THÀNH ĐÔ & BÍCH HUỆ
+	  </p>
+      
+    </section>
+  </main>
+
+  <footer class="footer-note">MADE WITH LOVE · ĐÔ & HUỆ · 27.12.2026</footer>
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+
+    <button class="lightbox-close" aria-label="Đóng ảnh">×</button>
+    <img src="" alt="Ảnh cưới phóng to">
+  </div>
+  <audio id="backgroundMusic" preload="auto"></audio>
+
+	<button id="musicToggle"
+			class="music-toggle"
+			aria-label="Bật hoặc tắt nhạc">
+		♪
+	</button>
+	<!-- card box btn -->
+	<button id="giftScroll"
+        class="gift-scroll-btn"
+        type="button"
+        aria-label="Đi đến hộp quà"
+        title="Hộp quà">
+		<img src="images/box.jpg" alt="Hộp quà">
+	</button>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
